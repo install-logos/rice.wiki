@@ -1,4 +1,4 @@
-#  logos ricing guideline
+## Color scheme, fonts
 
 * Font to use: terminus
 * Font size: we have to decide
