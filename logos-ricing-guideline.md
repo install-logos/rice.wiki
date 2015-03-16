@@ -4,6 +4,7 @@
 * Font size: we have to decide
 * Colors:
     * #025688 - 4chan green
+    * more to be added
 
 ## Artwork
 
