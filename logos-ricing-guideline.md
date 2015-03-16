@@ -2,9 +2,11 @@
 
 * Font to use: terminus
 * Font size: we have to decide
+* Colors:
+    * #025688 - 4chan green
 
 ## Artwork
 
-Wallpaper: ![](http://i.imgur.com/XxcOlbg.png)
-Logo: ![](http://i.imgur.com/YIfvPFT.png)
+Wallpaper: ![pape](http://i.imgur.com/XxcOlbg.png)
+Logo: ![logo](http://i.imgur.com/YIfvPFT.png)
 
